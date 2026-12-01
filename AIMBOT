@@ -1,13 +1,3 @@
---[[
-
-	Universal Aimbot Module by Exunys © CC0 1.0 Universal (2023)
-
-	https://github.com/Exunys
-
-]]
-
---// Luraph Macros
-
 if LPH_OBFUSCATED == nil then -- Must wrap in an "if" statement: "The macro 'LPH_NO_VIRTUALIZE' cannot be assigned to. Check if LPH_OBFUSCATED is nil before assigning to macros."
 	LPH_NO_VIRTUALIZE = function(...)
 		return ...
